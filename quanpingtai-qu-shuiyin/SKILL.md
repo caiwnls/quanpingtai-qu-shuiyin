@@ -34,7 +34,7 @@ description: Build a video-downloader Space named "全平台去水印" in the us
   - 空状态原文：`还没有下载过视频，粘贴第一个链接试试。`
   - 每项含：封面、标题、文件大小、`保存 MP4`、`重新下载`、`删除` 按钮。
 - 页脚原文：`由 yt-dlp + ffmpeg 驱动 · 单个视频最大 80MB · 只下载公开视频。`
-- 界面语言：中文 / English 可切换，页面底部有语言选择（中文 / English），切换后全部文字和报错语言同步，选择保存到下次打开。英文标题：Snap Video（黑）+ No Watermark（红），介绍：Paste a link to extract the original video — watermark-free, up to 4K.，按钮：Paste link / Save →，历史：Download history。
+- 界面语言：中文 / English 可切换，页面底部有语言选择（中文 / English），切换后全部文字和报错语言同步，选择保存到下次打开。英文标题：SaveVideo（黑）+ No Watermark（红），介绍：Paste a link to extract the original video — watermark-free, up to 4K.，按钮：Paste link / Save →，历史：Download history。
 - iPhone 优先（mobile-first），不横向溢出。
 
 ## 后端
