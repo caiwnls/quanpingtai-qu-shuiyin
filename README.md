@@ -1,4 +1,4 @@
-# Snap Video — Watermark-Free Downloader
+# SaveVideo
 
 [中文](README.zh-CN.md) · **English**
 
